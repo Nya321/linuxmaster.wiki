@@ -83,7 +83,7 @@ Check: alsamixer, nmtui-connect
 
 
 /.config/conky/conky.conf
-Цвет фона
+## Цвет фона
 
 sudo nano /usr/lib/x86_64-linux-gnu/openbox-autostart
 
