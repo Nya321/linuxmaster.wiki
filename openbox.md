@@ -4,8 +4,11 @@ apt install openbox obmenu obconf tint2
 Check: alsamixer, nmtui-connect, spacefm
 # My configuration
 [**~/.config/openbox/autostart.sh**](https://github.com/Nya321/linuxmaster/blob/master/Openbox-Desktop/autostart.sh)
+
 [ **~/.config/openbox/menu.xml**](https://github.com/Nya321/linuxmaster/blob/master/Openbox-Desktop/menu.xml)
+
 [ **/home/master17/.config/openbox/rc.xml**](https://github.com/Nya321/linuxmaster/blob/master/Openbox-Desktop/rc.xml)
+
 [ **/.config/conky/conky.conf**](https://github.com/Nya321/linuxmaster/blob/master/Openbox-Desktop/conky.conf)
 
 [**/home/master17/.config/mycfg/mute.script**](https://github.com/Nya321/linuxmaster/blob/master/Openbox-Desktop/mute.script)
