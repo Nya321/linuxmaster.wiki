@@ -10,19 +10,19 @@ Check: alsamixer, nmtui-connect
 
 **~/.config/openbox/menu.xml**
 
-> <?xml version="1.0" encoding="utf-8"?>
-> <openbox_menu xmlns="http://openbox.org/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://openbox.org/                 file:///usr/share/openbox/menu.xsd">
->         <menu id="root-menu" label="Openbox 3">
->                <item label="Terminal emulator">
->                        <action name="Execute">
->                                <execute>x-terminal-emulator</execute>
->                        </action>
->                </item>
->                <item label="Web browser">
->                       <action name="Execute">
->                                <execute>x-www-browser</execute>
->                        </action>
->                </item>
+>   <?xml version="1.0" encoding="utf-8"?>
+>   <openbox_menu xmlns="http://openbox.org/" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://openbox.org/                 file:///usr/share/openbox/menu.xsd">
+>           <menu id="root-menu" label="Openbox 3">
+>                 <item label="Terminal emulator">
+>                          <action name="Execute">
+>                                  <execute>x-terminal-emulator</execute>
+>                          </action>
+>                  </item>
+>                  <item label="Web browser">
+>                         <action name="Execute">
+>                                  <execute>x-www-browser</execute>
+>                          </action>
+>                  </item>
 >                 
 >                <menu id="/Debian"/>
 >                <separator/>
