@@ -16,7 +16,9 @@ Check: alsamixer, nmtui-connect, spacefm
 [**/home/master17/.config/mycfg/menu.desktop**](https://github.com/Nya321/linuxmaster/blob/master/Openbox-Desktop/menu.desktop)
 
 [**/home/master17/.config/mycfg/23.png**](https://github.com/Nya321/linuxmaster/blob/master/Openbox-Desktop/23.png)
+
 [ **/home/master17/.config/mycfg/18.png**](https://github.com/Nya321/linuxmaster/blob/master/Openbox-Desktop/18.png)
+
 [**/home/master17/.themes/elementary**](https://github.com/Nya321/linuxmaster/tree/master/Openbox-Desktop/elementary/openbox-3)
 
 # Цвет фона
