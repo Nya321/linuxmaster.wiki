@@ -9,3 +9,5 @@ cout <<
 Links to the internal wiki pages and some external sites:
 
 [openbox](openbox)
+
+[http://linuxmaster.wikia.com/wiki/Linuxmaster_Wiki](http://linuxmaster.wikia.com/wiki/Linuxmaster_Wiki)
